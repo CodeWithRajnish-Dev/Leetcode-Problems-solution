@@ -5,9 +5,22 @@
 ## Math
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0836-rectangle-overlap) |
 ## Geometry
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0836-rectangle-overlap) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
