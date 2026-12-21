@@ -7,6 +7,7 @@
 | ------- |
 | [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0836-rectangle-overlap) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Geometry
 |  |
 | ------- |
@@ -26,5 +27,6 @@
 ## Array
 |  |
 | ------- |
+| [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
 <!---LeetCode Topics End-->
