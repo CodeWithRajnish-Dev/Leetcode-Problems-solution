@@ -23,4 +23,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
+## Array
+|  |
+| ------- |
+| [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
 <!---LeetCode Topics End-->
