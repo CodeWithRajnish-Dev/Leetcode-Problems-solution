@@ -29,4 +29,9 @@
 | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
+| [3978-unique-middle-element](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3978-unique-middle-element) |
+## Counting
+|  |
+| ------- |
+| [3978-unique-middle-element](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3978-unique-middle-element) |
 <!---LeetCode Topics End-->
