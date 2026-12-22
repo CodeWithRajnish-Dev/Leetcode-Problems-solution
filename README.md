@@ -33,5 +33,22 @@
 ## Counting
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3978-unique-middle-element) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## String
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
