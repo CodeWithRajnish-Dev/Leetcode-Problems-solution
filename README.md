@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
+| [1592-rearrange-spaces-between-words](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1592-rearrange-spaces-between-words) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
