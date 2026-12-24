@@ -5,6 +5,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0836-rectangle-overlap) |
@@ -57,4 +58,8 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
