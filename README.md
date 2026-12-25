@@ -47,6 +47,7 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
+| [0796-rotate-string](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0796-rotate-string) |
 | [1592-rearrange-spaces-between-words](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1592-rearrange-spaces-between-words) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -65,4 +66,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0319-bulb-switcher) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
