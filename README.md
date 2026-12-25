@@ -29,6 +29,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0001-two-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
 | [3978-unique-middle-element](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3978-unique-middle-element) |
@@ -40,6 +41,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0001-two-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
