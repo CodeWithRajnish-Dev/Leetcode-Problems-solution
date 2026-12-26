@@ -32,6 +32,7 @@
 | [0001-two-sum](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0001-two-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
+| [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
 | [3978-unique-middle-element](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3978-unique-middle-element) |
 ## Counting
 |  |
@@ -43,6 +44,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0001-two-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -58,10 +60,12 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
+| [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
 ## Brainteaser
 |  |
 | ------- |
