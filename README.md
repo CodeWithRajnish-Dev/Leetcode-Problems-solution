@@ -9,6 +9,7 @@
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0836-rectangle-overlap) |
+| [1513-number-of-substrings-with-only-1s](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 ## Geometry
 |  |
@@ -50,6 +51,7 @@
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
 | [0796-rotate-string](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0796-rotate-string) |
+| [1513-number-of-substrings-with-only-1s](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1592-rearrange-spaces-between-words](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1592-rearrange-spaces-between-words) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
