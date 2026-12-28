@@ -11,6 +11,7 @@
 | [0836-rectangle-overlap](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0836-rectangle-overlap) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
+| [3894-traffic-signal-color](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -54,6 +55,7 @@
 | [1513-number-of-substrings-with-only-1s](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1592-rearrange-spaces-between-words](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1592-rearrange-spaces-between-words) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -68,6 +70,7 @@
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
 | [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
