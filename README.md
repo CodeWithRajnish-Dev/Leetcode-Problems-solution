@@ -33,6 +33,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0001-two-sum) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1920-build-array-from-permutation](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1920-build-array-from-permutation) |
 | [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
 | [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
 | [3978-unique-middle-element](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3978-unique-middle-element) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0415-add-strings) |
+| [1920-build-array-from-permutation](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1920-build-array-from-permutation) |
 | [3842-toggle-light-bulbs](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
