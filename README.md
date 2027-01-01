@@ -32,6 +32,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0001-two-sum) |
+| [1816-truncate-sentence](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1816-truncate-sentence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1920-build-array-from-permutation) |
 | [2057-smallest-index-with-equal-value](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/2057-smallest-index-with-equal-value) |
@@ -56,6 +57,7 @@
 | [0917-reverse-only-letters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0917-reverse-only-letters) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1513-number-of-substrings-with-only-1s) |
 | [1592-rearrange-spaces-between-words](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1592-rearrange-spaces-between-words) |
+| [1816-truncate-sentence](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/1816-truncate-sentence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/3894-traffic-signal-color) |
 ## Greedy
