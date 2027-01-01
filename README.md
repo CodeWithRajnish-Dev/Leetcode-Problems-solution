@@ -86,4 +86,12 @@
 |  |
 | ------- |
 | [0917-reverse-only-letters](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0917-reverse-only-letters) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CodeWithRajnish-Dev/Leetcode-Problems-solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
